@@ -10,9 +10,12 @@ export default defineConfig({
         }),
         tailwindcss(),
     ],
+<<<<<<< HEAD
     server: {
         watch: {
             ignored: ['**/storage/framework/views/**'],
         },
     },
+=======
+>>>>>>> 417f56e (first commit)
 });
